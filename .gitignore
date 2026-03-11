@@ -33,5 +33,20 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 
+# Python
+**/.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
 # Local / override files
 *.local
